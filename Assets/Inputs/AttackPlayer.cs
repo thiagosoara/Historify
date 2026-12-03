@@ -5,7 +5,7 @@ using UnityEngine;
 public class AttackPlayer : MonoBehaviour
 {
     private bool atacando;
-    public Animato animator;
+    public Animator animator;
 
     public Transform ataquePoint;
 
@@ -21,13 +21,13 @@ public class AttackPlayer : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        atacando = Input.GetbuttonDown("Fire2");
+        atacando = Input.GetButtonDown("Fire2");
         if(atacando == true){
-            Ataque()
+            Ataque();
         }
         void Ataque()
         {
-            animator.SetTrigger("ataque")
+            animator.SetTrigger("ataque");
         }
     }
 }
